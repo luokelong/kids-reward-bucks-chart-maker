@@ -1,0 +1,8 @@
+{
+  "name": "Kids Reward Bucks & Chart Maker",
+  "description": "Customize printable kids reward bucks, Mom Bucks earn-and-redeem charts, and weekly chore trackers as 100% vector PDFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
