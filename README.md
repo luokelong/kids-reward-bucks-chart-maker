@@ -1,5 +1,8 @@
 # Kids Reward Bucks & Chart Maker
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
+
 > Customize reward bucks, chore points, prizes & print themes
 
 Build a complete, personalized family or classroom reward economy in minutes—no design software required. **Kids Reward Bucks & Chart Maker** lets parents, homeschoolers, and teachers customize printable play-money reward bucks, an editable Mom Bucks earn-and-redeem menu, and a weekly chore tracking chart with a built-in kids bank balance log, then export everything as a crisp 100% vector PDF for US Letter or A4 paper.
